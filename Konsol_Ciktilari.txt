@@ -1,0 +1,74 @@
+Görev 1 - Öğrenci listesi
+5 öğrenci eklendi.
+103 silindi mi? true
+102 arama sonucu: 102 | Mert Kaya | CENG | GPA: 2.85 | Tamamlanan kredi: 36
+
+Kalan öğrenciler:
+105 | Ece Arslan | SENG | GPA: 3.58 | Tamamlanan kredi: 45
+104 | Deniz Çelik | CENG | GPA: 3.1 | Tamamlanan kredi: 39
+102 | Mert Kaya | CENG | GPA: 2.85 | Tamamlanan kredi: 36
+101 | Ayşe Yılmaz | CENG | GPA: 3.45 | Tamamlanan kredi: 42
+
+Görev 2 - Ders kayıt kuyruğu
+Eklenen istek sayısı: 8
+İşlenen: 101 | CENG201 | 2026-12-28T09:00:00Z
+İşlenen: 102 | CENG201 | 2026-12-28T09:01:00Z
+İşlenen: 103 | CENG201 | 2026-12-28T09:02:00Z
+Bekleyen istekler (5):
+104 | CENG201 | 2026-12-28T09:03:00Z
+105 | CENG201 | 2026-12-28T09:04:00Z
+106 | CENG201 | 2026-12-28T09:05:00Z
+107 | CENG201 | 2026-12-28T09:06:00Z
+108 | CENG201 | 2026-12-28T09:07:00Z
+
+Görev 3 - Ders bırakma yığını
+5 bırakma kaydı eklendi.
+Tepedeki kayıt (çıkarılmadan): 105 | MATH201 | 2026-12-28T09:04:00Z
+Çıkarılan: 105 | MATH201 | 2026-12-28T09:04:00Z
+Çıkarılan: 104 | MATH201 | 2026-12-28T09:03:00Z
+Kalan bırakma kayıtları:
+103 | MATH201 | 2026-12-28T09:02:00Z
+102 | MATH201 | 2026-12-28T09:01:00Z
+101 | MATH201 | 2026-12-28T09:00:00Z
+
+Görev 4 - Birleşik üniversite sistemi
+10 öğrenci, 5 kayıt isteği ve 2 bırakma kaydı eklendi.
+İşlenen: 101 | CENG201 | 2026-12-28T09:00:00Z
+İşlenen: 102 | CENG201 | 2026-12-28T09:01:00Z
+İşlenen: 103 | CENG201 | 2026-12-28T09:02:00Z
+İşlenen: 104 | CENG201 | 2026-12-28T09:03:00Z
+Öğrenci listesi:
+110 | Bora Kurt | CENG | GPA: 3.21 | Tamamlanan kredi: 38
+109 | Selin Öz | SENG | GPA: 3.81 | Tamamlanan kredi: 50
+108 | Can Koç | CENG | GPA: 2.94 | Tamamlanan kredi: 33
+107 | İrem Şen | SENG | GPA: 3.45 | Tamamlanan kredi: 42
+106 | Ali Akın | CENG | GPA: 3.9 | Tamamlanan kredi: 54
+105 | Ece Arslan | SENG | GPA: 3.58 | Tamamlanan kredi: 45
+104 | Deniz Çelik | CENG | GPA: 3.1 | Tamamlanan kredi: 39
+103 | Elif Demir | SENG | GPA: 3.72 | Tamamlanan kredi: 48
+102 | Mert Kaya | CENG | GPA: 2.85 | Tamamlanan kredi: 36
+101 | Ayşe Yılmaz | CENG | GPA: 3.45 | Tamamlanan kredi: 42
+Bekleyen kayıt istekleri:
+105 | CENG201 | 2026-12-28T09:04:00Z
+Ders bırakma kayıtları:
+110 | PHYS201 | 2026-12-28T09:01:00Z
+109 | MATH201 | 2026-12-28T09:00:00Z
+Ek özellik - İşlenen istek geçmişi:
+101 | CENG201 | 2026-12-28T09:00:00Z
+102 | CENG201 | 2026-12-28T09:01:00Z
+103 | CENG201 | 2026-12-28T09:02:00Z
+104 | CENG201 | 2026-12-28T09:03:00Z
+GPA sıralaması (yüksekten düşüğe):
+106 | Ali Akın | CENG | GPA: 3.9 | Tamamlanan kredi: 54
+109 | Selin Öz | SENG | GPA: 3.81 | Tamamlanan kredi: 50
+103 | Elif Demir | SENG | GPA: 3.72 | Tamamlanan kredi: 48
+105 | Ece Arslan | SENG | GPA: 3.58 | Tamamlanan kredi: 45
+107 | İrem Şen | SENG | GPA: 3.45 | Tamamlanan kredi: 42
+101 | Ayşe Yılmaz | CENG | GPA: 3.45 | Tamamlanan kredi: 42
+110 | Bora Kurt | CENG | GPA: 3.21 | Tamamlanan kredi: 38
+104 | Deniz Çelik | CENG | GPA: 3.1 | Tamamlanan kredi: 39
+108 | Can Koç | CENG | GPA: 2.94 | Tamamlanan kredi: 33
+102 | Mert Kaya | CENG | GPA: 2.85 | Tamamlanan kredi: 36
+Ek özellik - Sınıf özeti
+Sınıfın GPA ortalaması: 3,401
+Ortalamanın üzerindeki öğrenci sayısı: 6
